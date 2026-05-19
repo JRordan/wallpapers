@@ -17,7 +17,7 @@ hl.monitor({
 })
 
 -- Mouse: flat acceleration, reduced sensitivity for high DPI
-hl.settings({
+hl.config({
     input = {
         sensitivity = -0.5,
         accel_profile = "flat",
